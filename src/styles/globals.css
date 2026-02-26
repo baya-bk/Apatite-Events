@@ -16,6 +16,8 @@
   --color-brand-gold: #D5AB79;
   --color-brand-goldDark: #A97C47;
   --color-neutralLight: #F2F2F2;
+  --color-services-bg: #F9F9F9;
+  --color-navbar-light: #FFFFFFCC;
 
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);

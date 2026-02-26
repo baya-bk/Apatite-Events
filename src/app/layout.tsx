@@ -31,6 +31,8 @@ export const metadata: Metadata = {
   },
 };
 
+import SmoothScroll from "@/components/SmoothScroll";
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -41,14 +43,16 @@ export default function RootLayout({
       <body
         className={`${inter.variable} ${alumniSans.variable} ${spaceGrotesk.variable} font-sans antialiased min-h-screen flex flex-col bg-brand-emerald text-neutralLight overflow-x-hidden`}
       >
-        <header className="fixed top-0 left-0 w-full z-[1300]">
-          <AnnouncementBar />
-          <Navbar />
-        </header>
-        <main className="flex-grow">
-          {children}
-        </main>
-        <Footer />
+        <SmoothScroll>
+          <header className="fixed top-0 left-0 w-full z-[1300]">
+            <AnnouncementBar />
+            <Navbar />
+          </header>
+          <main className="flex-grow">
+            {children}
+          </main>
+          <Footer />
+        </SmoothScroll>
       </body>
     </html>
   );

@@ -11,6 +11,7 @@ export default function Home() {
       <About />
       <div className="w-full h-[1px] bg-neutralLight/20"></div>
       <Services />
+      <div className="w-full h-[1px] bg-neutralLight/20"></div>
       <Partners />
     </>
   );
